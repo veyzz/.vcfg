@@ -384,7 +384,7 @@ set -g @continuum-restore 'on'
 # fzf screen search
 set -g @plugin 'laktak/extrakto'
 set -g @extrakto_key 't'
-set -g @extrakto_split_direction 'v'
+set -g @extrakto_split_direction 'p'
 set -g @extrakto_insert_key 'enter'
 set -g @extrakto_copy_key 'ctrl-y'
 set -g @extrakto_edit_key 'ctrl-o'
