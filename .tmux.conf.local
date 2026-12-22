@@ -364,6 +364,7 @@ set -g focus-events on
 
 # system buff
 set -g @plugin 'tmux-plugins/tmux-yank'
+set -g @yank_action 'copy-pipe'
 
 # file/url manager
 set -g @plugin 'Morantron/tmux-fingers'
