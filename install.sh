@@ -67,7 +67,7 @@ ln -sft ~/.config/lazygit ~/.vcfg/.config/lazygit/config.yml
 # git
 git config --global alias.lg "log --graph --date-order --abbrev-commit \
 --date=relative --pretty=format:\
-'%C(auto)%h -%d%C(reset) %s %C(cyan)(%cr) %C(bold black)<%an>%C(reset)'"
+'%C(auto)%h -%d%C(reset) %s %C(cyan)(%cr) %C(brightblack)<%an>%C(reset)'"
 git config --global alias.dt "difftool --tool=nvimdiff"
 git config --global alias.mt "mergetool"
 git config --global merge.tool nvimdiff
